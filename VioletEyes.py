@@ -145,7 +145,7 @@ def Cast_Selector():
             print("6. Hybrid")
             SPECIES = input("Select a number from 0-6: ")
 
-        if SPECIES == "0":
+        if SPECIES == "0" and roll_result == 6:
             castMember["speed"] = 20
             castMember["strength"] = 25
             castMember["health"] = 25
@@ -460,7 +460,7 @@ def response():
 
     if response == "2":
         print(
-            '"By void, this devil acts like they have no clue what I mean." It seems you chose the wrong words.'
+            '"By void, this devil acts like thsey have no clue what I mean." It seems you chose the wrong words.'
         )
     if response == "3":
         print("The bartender seems to be shocked by your acceptance of his words.")
@@ -481,6 +481,10 @@ def response():
             print('"You\'re actually leaving... without burning down the building." The bartender says.')
             print('"Wait!? I never got your name."')
             print('My name is', castMember["name"])
+        else:
+          random_error()
+    else:
+      random_error()
 
 
 response()
