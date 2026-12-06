@@ -1,3 +1,3 @@
 # Game Of Violet Eyes
 My watcher inspired fan game
-Feel free to make modes
+Feel free to make mods
